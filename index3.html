@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            font-family: Arial;
+            
+        }
+        form {
+            width: 50%;
+            margin-bottom: 10px;
+        }
+        label {
+            display: block;
+        }
+        input {
+            border: 1px solid grey;
+            padding: 5px 10px;
+        }
+        button {
+            background: dodgerblue;
+            color: white;
+            border: none;
+            padding: 10px 15px;
+        }
+        button:hover{
+            background: darkblue;
+        }
+    </style>
+</head>
+<body>
+    <form method="post" action="procesa3.php">
+        <label for="n">Número</label>
+        <input type="text" id="n" name="n">
+        <br>
+        <br>
+        <button type="submit">Enviar</button>
+    </form>
+</body>
+</html>
